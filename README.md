@@ -14,7 +14,7 @@ calendario, aule libere e Pomodoro, tutto in un'unica app.
 > **App non ufficiale**, non affiliata né approvata dal Politecnico di Milano. Usa le registrazioni solo per
 > studio personale e nel rispetto del regolamento di Ateneo. Vedi [Privacy e uso responsabile](PRIVACY.md).
 
-<p align="center"><img src="docs/screenshots/lezione.png" alt="Pagina della lezione: video, trascrizione sincronizzata e sommario"></p>
+<p align="center"><img src="docs/screenshots/hero.jpg" alt="PoliDesk: le tue lezioni, trascritte in locale"></p>
 
 ---
 
@@ -35,6 +35,8 @@ calendario, aule libere e Pomodoro, tutto in un'unica app.
 | **🤖 Assistenti AI e script** | Server **MCP** e **riga di comando** per usare PoliDesk da Claude o dal tuo flusso di lavoro. |
 
 ## Screenshot
+
+<p align="center"><img src="docs/screenshots/lezione.png" alt="Pagina della lezione: video, trascrizione sincronizzata e sommario"></p>
 
 | | |
 |---|---|
